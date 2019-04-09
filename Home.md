@@ -1,9 +1,3 @@
-![](https://github.com/iurisegtovich/estimation/raw/master/docs/splash.png)
-
-* Ver codebase no github: [https://github.com/iurisegtovich/estimation](https://github.com/iurisegtovich/estimation)
-
-* Download zip: [https://github.com/iurisegtovich/estimation/zipball/master]()
-
 # Resumo
 
 O problema de estimação de parâmetros de modelos não lineares é um problema recorrente na engenharia química.
