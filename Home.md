@@ -1,3 +1,3 @@
 Welcome to the estimation wiki!
 
-[index](images/index.png)
+![index](images/index.png)
